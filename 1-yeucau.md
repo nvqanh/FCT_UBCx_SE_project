@@ -6,7 +6,7 @@ Là học sinh, em muốn có thể gia hạn sách online để tiếp tục đ
 
 (Mức ưu tiên cao vì đây là tính năng cốt lõi, cần có để sử dụng hiệu quả)
 
-Là thủ thư, tôi muốn ứng dụng có thể cho phép tôi thực hiện tạo thêm mục (khi mượn sách) và xóa mục (khi trả sách) trong vòng 0.2 giây để đỡ mất nhiều thời gian.
+Là thủ thư, tôi muốn ứng dụng có thể cho phép tôi thực hiện tạo thêm mục trong danh sách mượn (khi mượn sách) và xóa mục (khi trả sách) trong vòng 0.2 giây để đỡ mất nhiều thời gian.
 
 (Mức ưu tiên cao vì đây là tính chất cốt lõi, cần có để sử dụng hiệu quả)
 
